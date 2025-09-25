@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Construção de Super Prompt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Jogo de Construção de Super Prompt</h1>
+            <p>Analisa os exemplos e escolhe os melhores para construir um super prompt eficaz!</p>
+            <p class="subtitle">Nem todas as opções são igualmente boas. Usa o teu julgamento!</p>
+        </header>
+
+        <div class="game-container">
+            <div class="score-board">
+                <div class="score">
+                    <span>Pontuação: </span>
+                    <span id="score">0</span>
+                </div>
+                <div class="level">
+                    <span>Nível: </span>
+                    <span id="level">1</span>
+                </div>
+            </div>
+
+            <div class="game-steps">
+                <div class="step active" id="step-context">
+                    <h2>1. Escolha o Contexto</h2>
+                    <p>Analisa cada contexto e escolhe aquele que fornece informações mais úteis para criar um super prompt eficaz:</p>
+                    <div class="options" id="context-options">
+                        <!-- Opções serão preenchidas via JavaScript -->
+                    </div>
+                </div>
+
+                <div class="step" id="step-task">
+                    <h2>2. Defina a Tarefa</h2>
+                    <p>Compara as tarefas e escolhe aquela que é mais específica e clara sobre o que deve ser feito:</p>
+                    <div class="options" id="task-options">
+                        <!-- Opções serão preenchidas via JavaScript -->
+                    </div>
+                </div>
+
+                <div class="step" id="step-format">
+                    <h2>3. Selecione o Formato</h2>
+                    <p>Analisa os formatos e escolhe o que produzirá uma resposta mais estruturada e profissional:</p>
+                    <div class="options" id="format-options">
+                        <!-- Opções serão preenchidas via JavaScript -->
+                    </div>
+                </div>
+
+                <div class="step" id="step-style">
+                    <h2>4. Escolha o Estilo</h2>
+                    <p>Compara os estilos de linguagem e escolhe o mais apropriado para o contexto empresarial:</p>
+                    <div class="options" id="style-options">
+                        <!-- Opções serão preenchidas via JavaScript -->
+                    </div>
+                </div>
+
+                <div class="step" id="step-result">
+                    <h2>🎉 O Teu Super Prompt Final</h2>
+                    <div class="prompt-result">
+                        <textarea id="final-prompt" readonly></textarea>
+                        <button id="copy-prompt">📋 Copiar Super Prompt</button>
+                    </div>
+                    <div class="feedback" id="feedback">
+                        <!-- O feedback será exibido aqui -->
+                    </div>
+                    <button id="new-game" class="new-game-btn">🔄 Novo Jogo</button>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
